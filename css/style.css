@@ -159,12 +159,16 @@ tbody tr:hover{background:#142b42}
   border-radius: 28px !important;
   overflow: hidden !important;
 }
-.portrait-frame img {
-  border-radius: 20px !important;
+.portrait-frame {
+  border-radius: 24px 24px 0 0 !important;
+  overflow: hidden !important;
 }
-.portrait-frame,
+
 .portrait-frame img {
-  border-radius: 24px !important;
+  border-radius: 24px 24px 0 0 !important;
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 
