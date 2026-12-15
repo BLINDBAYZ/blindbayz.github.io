@@ -170,5 +170,29 @@ tbody tr:hover{background:#142b42}
   width: 100%;
   height: auto;
 }
+.logo-frame,
+.brand-mark.logo-frame {
+  padding: 0 !important;
+  overflow: visible !important;
+  border-radius: 50% !important;
+  border: 0 !important;
+  outline: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.logo-frame img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  transform: scale(1.18) !important;
+  transform-origin: center !important;
+  border-radius: 0 !important;
+}
 
 
