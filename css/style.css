@@ -150,8 +150,8 @@ tbody tr:hover{background:#142b42}
 }
 .logo-frame img {
   display: block;
-  width: 100%;
-  height: 100%;
+  width: 90%;
+  height: 90%;
   object-fit: contain;
   transform: scale(1.15);
   transform-origin: center;
