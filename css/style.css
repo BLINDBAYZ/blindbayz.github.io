@@ -159,5 +159,8 @@ tbody tr:hover{background:#142b42}
   border-radius: 28px !important;
   overflow: hidden !important;
 }
+.portrait-frame img {
+  border-radius: 20px !important;
+}
 
 
