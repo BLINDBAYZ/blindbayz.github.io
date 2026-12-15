@@ -155,4 +155,8 @@ tbody tr:hover{background:#142b42}
 .chief-card {
   transform: rotate(0deg) !important;
 }
+.chief-card {
+  border-radius: 28px !important;
+  overflow: hidden !important;
+}
 
