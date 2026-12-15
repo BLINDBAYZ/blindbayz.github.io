@@ -150,8 +150,7 @@ tbody tr:hover{background:#142b42}
 }
 .logo-frame img {
   display: block;
-  width: 100
+  width: 100%;
 .chief-card {
-  transform: rotate(0deg);
-}
+  transform: rotate(0deg) !important;
 
