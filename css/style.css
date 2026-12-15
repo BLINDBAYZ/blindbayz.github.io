@@ -150,11 +150,24 @@ tbody tr:hover{background:#142b42}
 }
 .logo-frame img {
   display: block;
-  width: 5%;
+  width: 100%;
 }
 .chief-card {
   transform: rotate(0deg) !important;
 }
 
+.chief-card {
+  border-radius: 36px !important;
+  overflow: hidden !important;
+}
+
+.portrait-frame {
+  border-radius: 28px !important;
+  overflow: hidden !important;
+}
+
+.chief-card figcaption {
+  border-radius: 0 0 26px 26px !important;
+}
 
 
